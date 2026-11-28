@@ -1,0 +1,19 @@
+BACKGROUND = "#141417"
+PANEL = "#1e1e24"
+INPUT = "#272730"
+BORDER = "#32323e"
+
+TEXT_PRIMARY = "#f4f4f5"
+TEXT_MUTED = "#a1a1aa"
+
+PRIMARY = "#8b5cf6"
+PRIMARY_HOVER = "#7c3aed"
+FOUND = "#14b8a6"
+SEARCH_PATH = "#f59e0b"
+CLEAR = "#f59e0b"
+EXIT = "#e11d48"
+TRAVERSAL = "#6366f1"
+EDGE = "#4b5563"
+
+UI_FONT = "Segoe UI"
+NODE_FONT = "Consolas"
